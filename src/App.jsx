@@ -58,7 +58,7 @@ function App() {
           </div>
         </div>
         {loading ? (
-          <p>Loading...</p>
+          <p>Loading....</p>
         ) : error ? (
           <p>{error}</p>
         ) : (
